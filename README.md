@@ -71,7 +71,7 @@ This tool loads the trained image forgery segmentation model, performs inference
 The system uses the provided OpenRouter API through the AWS proxy:
 
 ```text
-https://5f5832nb90.execute-api.eu-central-1.amazonaws.com/v1
+https://
 ```
 
 No API key is required when using this proxy URL. The code uses:
